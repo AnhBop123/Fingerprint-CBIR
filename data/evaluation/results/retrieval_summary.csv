@@ -1,0 +1,6 @@
+﻿test_type,queries,rank1_count,hit5_count,rank1_percent,hit5_percent,mrr_at5
+original,100,100,100,100.0,100.0,1.0
+rotation,100,0,0,0.0,0.0,0.0
+brightness,100,59,99,59.0,99.0,0.6997
+noise,100,0,0,0.0,0.0,0.0
+ALL,400,159,199,39.75,49.75,0.4249

@@ -1,0 +1,8 @@
+﻿method,dimensions,queries,rank1_count,hit5_count,rank1_percent,hit5_percent,mrr_at5
+GLCM,5,400,101,102,25.25,25.5,0.2537
+HOG,1764,400,159,199,39.75,49.75,0.4249
+Intensity,2,400,59,100,14.75,25.0,0.1851
+GLCM + HOG,1769,400,159,199,39.75,49.75,0.4249
+GLCM + Intensity,7,400,100,102,25.0,25.5,0.2519
+HOG + Intensity,1766,400,159,199,39.75,49.75,0.4249
+GLCM + HOG + Intensity,1771,400,159,199,39.75,49.75,0.4249

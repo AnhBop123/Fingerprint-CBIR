@@ -1,0 +1,11 @@
+﻿test_type,method,queries,rank1_count,hit5_count,rank1_percent,hit5_percent,mrr_at5
+original,Without StandardScaler,100,100,100,100.0,100.0,1.0
+original,With StandardScaler,100,100,100,100.0,100.0,1.0
+rotation,Without StandardScaler,100,2,7,2.0,7.0,0.0417
+rotation,With StandardScaler,100,0,0,0.0,0.0,0.0
+brightness,Without StandardScaler,100,4,7,4.0,7.0,0.0517
+brightness,With StandardScaler,100,59,99,59.0,99.0,0.6997
+noise,Without StandardScaler,100,100,100,100.0,100.0,1.0
+noise,With StandardScaler,100,0,0,0.0,0.0,0.0
+ALL,Without StandardScaler,400,206,214,51.5,53.5,0.5233
+ALL,With StandardScaler,400,159,199,39.75,49.75,0.4249
